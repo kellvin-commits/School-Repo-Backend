@@ -9,8 +9,6 @@ const studentRoute=require('./routes/studentRoute');
 const PORT=process.env.PORT;
 const app=express();
 connectToDb();
-
-
 app.use(express.json());
 app.use(cors());
 
